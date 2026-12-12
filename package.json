@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-em-spectrum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The electromagnetic spectrum by Amer Karim: which band a wavelength belongs to, its frequency, and what each band is used for and how it harms",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
